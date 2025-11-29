@@ -1,0 +1,5 @@
+{
+  "name": "Gemini WA Bot",
+  "description": "A WhatsApp bot using Baileys and Google Gemini API, packaged for Termux and Koyeb.",
+  "requestFramePermissions": []
+}
